@@ -1,0 +1,9 @@
+{
+  "name": "Wall Connector",
+  "short_name": "Wall Connector",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#111111",
+  "theme_color": "#03a9f4",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}

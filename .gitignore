@@ -1,0 +1,17 @@
+# Third-party projects kept locally for reference only (see README credits)
+/reference/
+
+# Local data
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+__pycache__/
+*.pyc
+static/mdi/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

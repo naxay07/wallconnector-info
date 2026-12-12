@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#fafafa">
+<meta name="color-scheme" content="light dark">
+<title>Wall Connector</title>
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="/mdi/css/materialdesignicons.min.css">
+<link rel="stylesheet" href="style.css">
+<script>
+  // Apply the saved theme before first paint to avoid a flash.
+  (function () {
+    var t = localStorage.getItem("wc-theme") || "auto";
+    var dark = t === "dark" || (t === "auto" && matchMedia("(prefers-color-scheme: dark)").matches);
+    document.documentElement.setAttribute("data-theme", dark ? "dark" : "light");
+  })();
+</script>
+</head>
+<body>
+<header class="toolbar">
+  <div class="toolbar-row">
+    <div class="brand"><span class="mdi mdi-ev-station"></span><span>Wall Connector</span></div>
+    <nav class="tabs" id="tabs"></nav>
+    <div class="actions">
+      <span class="conn" id="conn" title=""><span class="dot"></span><span id="conn-text"></span></span>
+      <button class="icon-btn lang-btn" id="btn-lang" type="button"></button>
+      <button class="icon-btn" id="btn-theme" type="button"><span class="mdi"></span></button>
+    </div>
+  </div>
+</header>
+<div id="banner"></div>
+<main id="view"></main>
+<div id="tooltip" class="tooltip" hidden></div>
+<script src="app.js"></script>
+</body>
+</html>

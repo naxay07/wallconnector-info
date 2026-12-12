@@ -1,0 +1,5 @@
+# The target is Linux: keep LF everywhere, even when checked out on Windows.
+* text=auto eol=lf
+*.png binary
+*.woff binary
+*.woff2 binary
