@@ -54,3 +54,10 @@ Kod kopyalanmadı; belgelenmemiş API hakkındaki bilgiler şu projelerden öğr
 - Icons: [Material Design Icons](https://pictogrammers.com/library/mdi/) by Pictogrammers
 
 Not affiliated with Tesla. / Tesla ile bağlantılı değildir.
+
+## License / Lisans
+
+[GPL-3.0](LICENSE). You may use, change and share this project; shared modified versions must
+stay under GPL-3.0 with their source available. / Bu projeyi kullanabilir, değiştirebilir ve
+paylaşabilirsiniz; paylaşılan değiştirilmiş sürümler de kaynak koduyla birlikte GPL-3.0 altında
+kalmalıdır.

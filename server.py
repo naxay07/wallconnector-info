@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# Copyright (C) 2026 naxay07
+# SPDX-License-Identifier: GPL-3.0-or-later
 """WC Info - lightweight local dashboard for the Tesla Wall Connector Gen 3.
 
 Standard library only (Python 3.9+). Polls the charger's local API, keeps recent
