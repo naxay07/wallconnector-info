@@ -27,7 +27,14 @@ Settings live in [wcinfo.env](wcinfo.env). To preview only the web page, use
 
 ## Türkçe
 
-**Ne yapar?**
+# WC Info
+
+Home Assistant stili bir sayfada Tesla Wall Connector Gen3'ün bilgilerini gösteren hafif bir proje. Orange Pi Zero 3 gibi SBC'ler için tasarlanmıştır.
+
+> ⚠️ **DİKKAT! Bu proje henüz yapım aşamasındadır ve gerçek donanımlarla test edilmemiştir!**
+> Yalnızca web sayfası sahte veriyle test edilmiştir. Henüz proje gerçek bir SBC'de veya Wall Connector ile test edilmemiştir.
+
+**Bu proje ne iş yapar?**
 - Şarj ünitesinin yerel API'sindeki her şeyi gösterir: durum, güç, fazlar, sıcaklıklar, Wi-Fi,
   ömür boyu sayaçlar, grafikler ve şarj oturumları.
 - Giriş yok, ek paket yok: düz Python 3 ve düz bir HTML sayfası.
